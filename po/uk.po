@@ -1,0 +1,137 @@
+# Mensagens traduzíveis de launchpad-search.
+# Димко <Dymkovych@proton.me>, 2026.
+#
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"MIME-Version: 1.0\n"
+"Project-Id-Version: unnamed project\n"
+"Last-Translator: Димко <Dymkovych@proton.me>\n"
+"Language-Team: Ukrainian\n"
+"Language: uk\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : "
+"n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"PO-Revision-Date: 2026-12-05 17:44+0200\n"
+"X-Generator: Gtranslator 50.0\n"
+
+msgid "Add"
+msgstr "Додати"
+
+msgid "Address (%s is the searched text)"
+msgstr "Адреса (%s — пошуковий запит)"
+
+msgid "App"
+msgstr "Програма"
+
+msgid "Bookmark"
+msgstr "Закладка"
+
+msgid "Browse files and folders"
+msgstr "Огляд файлів і тек"
+
+msgid "Calculate"
+msgstr "Обчислення"
+
+msgid "Calculator"
+msgstr "Калькулятор"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Change"
+msgstr "Змінити"
+
+msgid "Command"
+msgstr "Команда"
+
+msgid "Could not open the result"
+msgstr "Не вдалося відкрити результат"
+
+msgid "Default browser only: Chrome, Chromium, Brave, Edge or Vivaldi"
+msgstr ""
+"Лише для основного вебоглядача: Chrome, Chromium, Brave, Edge або Vivaldi"
+
+msgid "Disabled"
+msgstr "Вимкнено"
+
+msgid "Esc cancels. Backspace disables the shortcut."
+msgstr "Esc — скасувати, Backspace — вимкнути скорочення."
+
+msgid "File"
+msgstr "Файл"
+
+msgid "Folder"
+msgstr "Тека"
+
+msgid "Keyword"
+msgstr "Ключове слово"
+
+msgid "Keyword searches"
+msgstr "Пошук за ключовими словами"
+
+msgid "Maximum results"
+msgstr "Максимум результатів"
+
+msgid "New keyword search"
+msgstr "Новий пошук за ключовим словом"
+
+msgid "Prefixes"
+msgstr "Префікси"
+
+msgid "Press Enter to copy the result"
+msgstr "Натисніть Enter, щоб скопіювати результат"
+
+msgid "Press the new shortcut"
+msgstr "Введіть нове скорочення"
+
+msgid "Remove"
+msgstr "Вилучити"
+
+msgid "Run in background"
+msgstr "Запуск у фоні"
+
+msgid "Run in terminal"
+msgstr "Запуск у терміналі"
+
+msgid "Search"
+msgstr "Пошук"
+
+msgid "Search %s for “%s”"
+msgstr "Шукати «%2$s» у %1$s"
+
+msgid "Search apps, windows, files or type a calculation"
+msgstr "Введіть назву програми, вікна, файлу або вираз"
+
+msgid "Search browser bookmarks"
+msgstr "Пошук у закладках браузера"
+
+msgid "Search the web"
+msgstr "Пошук у мережі"
+
+msgid "Search the web for “%s”"
+msgstr "Шукати «%s» у мережі"
+
+msgid "Shortcut"
+msgstr "Клавіатурне скорочення"
+
+msgid "Switch to %s"
+msgstr "Перемкнутися на %s"
+
+msgid "System"
+msgstr "Система"
+
+msgid "Type the keyword before the text, for example: @y cats"
+msgstr "Вводьте ключове слово перед запитом, наприклад: @y котики"
+
+msgid "Use Super, Ctrl or Alt together with another key."
+msgstr "Поєднуйте Super, Ctrl або Alt з іншою клавішею."
+
+msgid "Web"
+msgstr "Мережа"
+
+msgid "Web search address (%s is the searched text)"
+msgstr "Адреса вебпошуку (%s — пошуковий запит)"
+
+msgid "Window"
+msgstr "Вікно"
