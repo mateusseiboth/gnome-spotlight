@@ -71,7 +71,8 @@ A extensão não mexe nos atalhos do sistema. Para usar Super+Espaço, tire ante
 ## Traduções
 
 Português do Brasil (`po/pt_BR.po`), alemão (`po/de.po`, contribuição de
-[Malte H.](https://github.com/raqu1n), obrigado!) e francês (`po/fr.po`). Tradução nova é um `po/<idioma>.po`; o
+[Malte H.](https://github.com/raqu1n), obrigado!), francês (`po/fr.po`, contribuição de [mj42584](https://github.com/mj42584)) e
+ucraniano (`po/uk.po`, contribuição de [Dymkom](https://github.com/Dymkom)). Tradução nova é um `po/<idioma>.po`; o
 teste de catálogo reprova mensagem faltando, órfã ou com travessão em qualquer idioma.
 
 ## Instalação

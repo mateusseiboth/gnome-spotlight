@@ -50,6 +50,12 @@ describe("metadata.json", () => {
     );
   });
 
+  test("agradece a tradução ucraniana", () => {
+    expect(metadata.description).toContain(
+      "Ukrainian translation by Dymkom (https://github.com/Dymkom)",
+    );
+  });
+
   test("não cita produto de terceiros", () => {
     expect(`${metadata.name} ${metadata.description}`).not.toMatch(/spotlight|macos|cosmic/i);
   });
